@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Copy of Elevator & Escalator AI Technician",
+  "description": "An AI-powered assistant to diagnose and resolve elevator and escalator malfunctions using fault codes, technical files, and various recording inputs. Supports English and Arabic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
